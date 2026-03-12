@@ -170,4 +170,4 @@ curl -o all.csv "http://localhost:3000/oliveyoung/category/all?maxPages=5&format
 
 - **셀렉터 변경**: 올리브영 사이트 구조가 변경되면 `extractProducts()`의 CSS 셀렉터 업데이트 필요
 - **IP 차단**: 과도한 요청 시 차단될 수 있으므로 `delay` 파라미터로 적절한 간격 설정
-- **Chromium**: `puppeteer`는 Chromium 번들 설치. CI/CD에서는 `puppeteer-core` + 별도 Chrome 권장
+- **Chromium**: `puppeteer`는 Chromium 번들 설치. CI/CD에서는 `puppeteer-core` + 별도 Chrome 권장..
